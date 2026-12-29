@@ -4,7 +4,6 @@
 
 > **Diponkor Bala**<sup>1,†</sup>, **Santanu Misra**<sup>1,†</sup>, **Byullee Park**<sup>1,2,3,⋆</sup><br>
 > Departments of <sup>1</sup>Biophysics, <sup>2</sup>Metabiohealth and <sup>3</sup>Biopharmaceutical Convergence, Sungkyunkwan University, Suwon, Republic of Korea<br>
-> [Intelligent Optical and Acoustic System Laboratory (IOAS Lab)](https://www.byulleelab.com/)<br>
 > <sup>†</sup>Equal contribution · <sup>⋆</sup>Corresponding author<br>
 > IEEE International Symposium on Biomedical Imaging (ISBI) 2027 · paper link added after review
 
