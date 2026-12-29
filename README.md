@@ -299,10 +299,4 @@ Please also cite the ISIC 2018 challenge (Codella et al., 2019) and the PH2 data
 
 ---
 
-## License and acknowledgements
-
-This repository builds on the official [skin-IAV](https://github.com/sfu-mial/skin-IAV) code by the SFU Medical Image Analysis Lab, released under the MIT License. Our additions (`ambiguity/`, `figures/`, `repro/`, `scripts/`) are released under the same license; see [`LICENSE`](LICENSE).
-
-This work was supported by National Research Foundation of Korea (NRF) grants RS-2023-00210682, RS-2024-00462912, RS-2026-25522080 and RS-2026-25520892 funded by the Ministry of Science and ICT (MSIT), Korea, and by the BK21 FOUR program. We thank the IMA++, ISIC and PH2 teams for making their data publicly available.
-
 For questions, please open a GitHub issue or contact the corresponding author.
